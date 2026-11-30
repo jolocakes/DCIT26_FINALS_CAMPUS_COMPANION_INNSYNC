@@ -1,0 +1,27 @@
+﻿== flutter analyze ==
+Analyzing campus_companion...                                   
+No issues found! (ran in 8.3s)
+
+
+== flutter test ==
+
+00:00 +0: loading C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart
+00:00 +0: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +1: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +2: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +3: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +4: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +5: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +6: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +7: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +8: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:00 +9: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:01 +10: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:01 +11: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: drawer navigates between Home and About
+00:01 +12: C:/Users/Justine/Downloads/campus_companion/test/profile_screen_test.dart: tapping the profile card opens the detail view
+00:01 +13: C:/Users/Justine/Downloads/campus_companion/test/resources_test.dart: selecting a resource opens its detail with the selected data
+00:01 +14: C:/Users/Justine/Downloads/campus_companion/test/navigation_test.dart: Home opens Profile by stack navigation and Back returns to Home
+00:02 +15: C:/Users/Justine/Downloads/campus_companion/test/profile_screen_test.dart: tapping the profile image opens detail with safe fields only
+00:02 +16: C:/Users/Justine/Downloads/campus_companion/test/resources_test.dart: each resource opens its own detail page
+00:02 +17: All tests passed!
+

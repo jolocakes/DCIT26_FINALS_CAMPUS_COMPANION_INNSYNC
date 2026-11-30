@@ -1,0 +1,157 @@
+﻿7f38986 (HEAD -> main, origin/main) Add GitHub repository URL to README
+ccb899a Add test, analyzer and git evidence files
+59d7dd8 Add README with roster, contribution map and run instructions
+22b3463 Build profile detail as a scrollable column so every field is laid out
+0526092 Add unit and widget tests for navigation, resources and profile API
+03c44b1 Integrate Random User API profile with loading, error and retry states
+905ce36 Add campus resource list and selectable detail screen
+ccfc37f Add Home, Profile and About screens with Drawer navigation
+3b14142 Set Android app label and track Gradle wrapper files
+dba39ba Initial Flutter project structure
+commit 7f38986112e1758da241453d7512f87deeddb42e
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:48:01 2026 +0800
+
+    Add GitHub repository URL to README
+
+ README.md | 9 +++++----
+ 1 file changed, 5 insertions(+), 4 deletions(-)
+
+commit ccb899af689c246b6084fcb9e3c457ddc76614f3
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:39:35 2026 +0800
+
+    Add test, analyzer and git evidence files
+
+ evidence/git-log.txt            | 135 ++++++++++++++++++++++++++++++++++++++++
+ evidence/screenshots/README.txt |  10 +++
+ evidence/test-results.txt       |  27 ++++++++
+ 3 files changed, 172 insertions(+)
+
+commit 59d7dd81352702233ba5668a70b30965c6e67945
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:26:54 2026 +0800
+
+    Add README with roster, contribution map and run instructions
+
+ README.md | 148 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 146 insertions(+), 2 deletions(-)
+
+commit 22b346391d668891b248519cd474ab1155840980
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:23:03 2026 +0800
+
+    Build profile detail as a scrollable column so every field is laid out
+
+ lib/screens/profile_detail_screen.dart | 41 ++++++++++++++++++----------------
+ 1 file changed, 22 insertions(+), 19 deletions(-)
+
+commit 0526092b89e8f8c2b5913bb3caebc63659a24a31
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:22:59 2026 +0800
+
+    Add unit and widget tests for navigation, resources and profile API
+
+ test/navigation_test.dart              |  44 +++++++++++
+ test/profile_screen_test.dart          | 111 ++++++++++++++++++++++++++++
+ test/random_user_service_test.dart     | 129 +++++++++++++++++++++++++++++++++
+ test/resources_test.dart               |  60 +++++++++++++++
+ test/support/random_user_fixtures.dart |  56 ++++++++++++++
+ 5 files changed, 400 insertions(+)
+
+commit 03c44b196b3250fd932ed2a0cc44e9cb813d8943
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:19:02 2026 +0800
+
+    Integrate Random User API profile with loading, error and retry states
+
+ android/app/src/main/AndroidManifest.xml |   1 +
+ lib/models/community_profile.dart        |  66 +++++++++++++
+ lib/screens/home_screen.dart             |  10 +-
+ lib/screens/profile_detail_screen.dart   |  60 ++++++++++++
+ lib/screens/profile_screen.dart          | 156 ++++++++++++++++++++++++++++++-
+ lib/services/random_user_service.dart    |  70 ++++++++++++++
+ lib/widgets/profile_avatar.dart          |  35 +++++++
+ pubspec.lock                             |  32 +++++++
+ pubspec.yaml                             |   1 +
+ 9 files changed, 425 insertions(+), 6 deletions(-)
+
+commit 905ce36aebe502245693045244a1a07d2899e1d1
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:18:01 2026 +0800
+
+    Add campus resource list and selectable detail screen
+
+ lib/data/campus_resources.dart          | 34 ++++++++++++++++++
+ lib/models/campus_resource.dart         | 13 +++++++
+ lib/screens/home_screen.dart            | 64 +++++++++++++++++++++++++++------
+ lib/screens/resource_detail_screen.dart | 52 +++++++++++++++++++++++++++
+ 4 files changed, 153 insertions(+), 10 deletions(-)
+
+commit ccfc37f583d36d31915956a9583168e901aae5e2
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:17:32 2026 +0800
+
+    Add Home, Profile and About screens with Drawer navigation
+
+ lib/main.dart                   | 17 +++++++---
+ lib/screens/about_screen.dart   | 37 ++++++++++++++++++++++
+ lib/screens/home_screen.dart    | 29 +++++++++++++++++
+ lib/screens/profile_screen.dart | 13 ++++++++
+ lib/widgets/app_drawer.dart     | 70 +++++++++++++++++++++++++++++++++++++++++
+ pubspec.yaml                    |  4 +--
+ 6 files changed, 163 insertions(+), 7 deletions(-)
+
+commit 3b1414254babe1db5a09392cc8985836f58f33d5
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:17:32 2026 +0800
+
+    Set Android app label and track Gradle wrapper files
+
+ android/.gitignore                        |   3 +
+ android/app/src/main/AndroidManifest.xml  |   2 +-
+ android/gradle/wrapper/gradle-wrapper.jar | Bin 0 -> 53636 bytes
+ android/gradlew                           | 160 ++++++++++++++++++++++++++++++
+ android/gradlew.bat                       |  90 +++++++++++++++++
+ 5 files changed, 254 insertions(+), 1 deletion(-)
+
+commit dba39ba02c147a99567fb020a9fd55e74d9712d5
+Author: Jean8bit <dignokhean@gmai.com>
+Date:   Mon Nov 30 08:16:38 2026 +0800
+
+    Initial Flutter project structure
+
+ .gitignore                                         |  48 ++++
+ .metadata                                          |  33 +++
+ README.md                                          |   3 +
+ analysis_options.yaml                              |   7 +
+ android/.gitignore                                 |  14 ++
+ android/app/build.gradle.kts                       |  49 +++++
+ android/app/src/debug/AndroidManifest.xml          |   7 +
+ android/app/src/main/AndroidManifest.xml           |  45 ++++
+ .../com/example/campus_companion/MainActivity.kt   |   5 +
+ .../main/res/drawable-v21/launch_background.xml    |  12 +
+ .../src/main/res/drawable/launch_background.xml    |  12 +
+ .../app/src/main/res/mipmap-hdpi/ic_launcher.png   | Bin 0 -> 544 bytes
+ .../app/src/main/res/mipmap-mdpi/ic_launcher.png   | Bin 0 -> 442 bytes
+ .../app/src/main/res/mipmap-xhdpi/ic_launcher.png  | Bin 0 -> 721 bytes
+ .../app/src/main/res/mipmap-xxhdpi/ic_launcher.png | Bin 0 -> 1031 bytes
+ .../src/main/res/mipmap-xxxhdpi/ic_launcher.png    | Bin 0 -> 1443 bytes
+ android/app/src/main/res/values-night/styles.xml   |  18 ++
+ android/app/src/main/res/values/styles.xml         |  18 ++
+ android/app/src/profile/AndroidManifest.xml        |   7 +
+ android/build.gradle.kts                           |  24 ++
+ android/gradle.properties                          |   6 +
+ android/gradle/wrapper/gradle-wrapper.properties   |   5 +
+ android/settings.gradle.kts                        |  26 +++
+ lib/main.dart                                      |  16 ++
+ pubspec.lock                                       | 242 +++++++++++++++++++++
+ pubspec.yaml                                       |  20 ++
+ web/favicon.png                                    | Bin 0 -> 917 bytes
+ web/icons/Icon-192.png                             | Bin 0 -> 5292 bytes
+ web/icons/Icon-512.png                             | Bin 0 -> 8252 bytes
+ web/icons/Icon-maskable-192.png                    | Bin 0 -> 5594 bytes
+ web/icons/Icon-maskable-512.png                    | Bin 0 -> 20998 bytes
+ web/index.html                                     |  58 +++++
+ web/manifest.json                                  |  35 +++
+ 33 files changed, 710 insertions(+)
