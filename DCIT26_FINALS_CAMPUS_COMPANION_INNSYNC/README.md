@@ -9,7 +9,7 @@ INNSYNC
 
 ## GitHub repository
 
-https://github.com/jolocakes/
+https://github.com/jolocakes/DCIT26_FINALS_CAMPUS_COMPANION_INNSYNC
 
 ## Overview
 
